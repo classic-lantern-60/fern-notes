@@ -1,0 +1,12 @@
+name: Water rows
+on:
+  push:
+    branches: [rows]
+permissions:
+  contents: read
+jobs:
+  water:
+    runs-on: ubuntu-latest
+    environment: greenhouse
+    steps:
+      - run: echo "rows watered"
